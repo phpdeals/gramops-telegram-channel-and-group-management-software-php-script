@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/gramops-telegram-channel-and-group-management-software-php-script/sitemap.xml
